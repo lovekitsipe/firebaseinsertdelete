@@ -16,7 +16,7 @@ Scope of this project:
 Note: Installer generation is currently NOT implemented. Once electron-builder stablizes, I will add that to the project. 
 
 
-# nanograd
+# firebaseinsertdelete
 The only development dependency of this project is [Node.js](https://nodejs.org). So just make sure you have it installed.
 Then type few commands known to every Node developer...
 ```
