@@ -1,8 +1,8 @@
-electron-boilerplate-vue
+ozdevs
 ==============
 Comprehensive boilerplate application for [Electron runtime](http://electron.atom.io) and [Vue.js](http://vuejs.org). This project is based on [vue-templates/webpack](https://github.com/vuejs-templates/webpack) and the awesome work by @szwacz on [electron-boilerplate](https://github.com/szwacz/electron-boilerplate).
 
-**This README is a work in progress.** This version is a large departure from the previous iteration. If you're looking for the old version, see [this branch](https://github.com/bradstewart/electron-boilerplate-vue/tree/legacy).
+**This README is a work in progress.** This version is a large departure from the previous iteration. If you're looking for the old version, see [this branch](https://github.com/bradstewart/ozdevs/tree/legacy).
 
 Scope of this project:
 
@@ -16,12 +16,12 @@ Scope of this project:
 Note: Installer generation is currently NOT implemented. Once electron-builder stablizes, I will add that to the project. 
 
 
-# Quick start
+# ozdevs
 The only development dependency of this project is [Node.js](https://nodejs.org). So just make sure you have it installed.
 Then type few commands known to every Node developer...
 ```
-git clone https://github.com/bradstewart/electron-boilerplate-vue.git
-cd electron-boilerplate-vue
+git clone https://github.com/bradstewart/ozdevs.git
+cd ozdevs
 npm install
 npm start
 ```
@@ -32,7 +32,7 @@ npm start
 There are **two** `package.json` files:  
 
 #### 1. For development
-Sits on path: `electron-boilerplate-vue/package.json`. Here you declare dependencies for your development environment and build scripts. **This file is not distributed with real application!**
+Sits on path: `ozdevs/package.json`. Here you declare dependencies for your development environment and build scripts. **This file is not distributed with real application!**
 
 Also here you declare the version of Electron runtime you want to use:
 ```json
@@ -42,7 +42,7 @@ Also here you declare the version of Electron runtime you want to use:
 ```
 
 #### 2. For your application
-Sits on path: `electron-boilerplate-vue/app/package.json`. This is **real** manifest of your application. Declare your app dependencies here.
+Sits on path: `ozdevs/app/package.json`. This is **real** manifest of your application. Declare your app dependencies here.
 
 #### OMG, but seriously why there are two `package.json`?
 1. Native npm modules (those written in C, not JavaScript) need to be compiled, and here we have two different compilation targets for them. Those used in application need to be compiled against electron runtime, and all `devDependencies` need to be compiled against your locally installed node.js. Thanks to having two files this is trivial.
